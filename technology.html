@@ -50,11 +50,10 @@
       <div class="card">
         <h3>Tools we work in every day</h3>
         <ul class="list">
-          <li><span>AI and agents</span><span>LLM APIs, Python, agent orchestration</span></li>
+          <li><span>AI and agents</span><span>Claude Duet, OpenAI Codex, Meta Muse, Grok Bot</span></li>
           <li><span>Data platforms</span><span>Databricks, PySpark, Delta Lake</span></li>
           <li><span>Healthcare data</span><span>Epic Clarity, Caboodle</span></li>
           <li><span>Cloud</span><span>Azure</span></li>
-          <li><span>Analytics</span><span>Power BI, Tableau, Qlik</span></li>
         </ul>
       </div>
     </div>
@@ -142,7 +141,7 @@
     ["data", "Healthcare data engineering", "Databricks pipelines, Epic Clarity and Caboodle integration, and data flows designed for HIPAA requirements.", ["Databricks", "Epic Clarity", "Delta Lake", "PySpark"]],
     ["strategy", "AI readiness and platform strategy", "An honest look at your data, platforms and governance, and a roadmap that ties AI work to outcomes you can measure.", ["Strategy", "Cloud architecture", "Roadmapping", "Azure"]],
     ["train", "Databricks training and enablement", "Hands-on training that helps your team build on and govern the platform themselves.", ["Training", "Unity Catalog", "MLflow"]],
-    ["bi", "Business intelligence and analytics", "Data models and dashboards that answer the questions your leaders actually ask.", ["Power BI", "Tableau", "Qlik", "Data modeling"]]
+    ["bi", "Business intelligence and analytics", "Data models and dashboards that answer the questions your leaders actually ask.", ["Data modeling", "Dashboards"]]
   ];
   document.getElementById('svc').innerHTML = svc.map(([i, t, d, tags]) =>
     `<div class="card"><div class="ico"><svg viewBox="0 0 24 24">${ic[i]}</svg></div><h3>${t}</h3><p>${d}</p><div class="tags">${tags.map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
