@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://arrocore.com/#org", "name": "Arrocore LLC", "alternateName": "Arrocore", "url": "https://arrocore.com/", "logo": "https://arrocore.com/img/mark.svg", "description": "AI consulting and product development, and Arrocore Press, a publisher of technology and academic books for education.", "founder": {"@type": "Person", "@id": "https://donaldhkim.com/#person", "name": "Donald H. Kim", "url": "https://donaldhkim.com/", "sameAs": ["https://www.linkedin.com/in/donaldhkim/"]}, "address": {"@type": "PostalAddress", "addressLocality": "Colleyville", "addressRegion": "TX", "addressCountry": "US"}, "department": {"@type": "Organization", "name": "Arrocore Press", "url": "https://arrocore.com/press.html"}}, {"@type": "WebSite", "@id": "https://arrocore.com/#website", "name": "Arrocore", "url": "https://arrocore.com/", "publisher": {"@id": "https://arrocore.com/#org"}}]}</script>
 </head>
 <body>
@@ -136,6 +136,7 @@
         <p class="lede muted">Practical writing on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.</p>
       </div>
       <div class="posts" id="posts"></div>
+      <p class="all-posts"><a href="blog/index.html">All articles &rarr;</a></p>
     </div>
   </section>
 
@@ -196,46 +197,15 @@
       <a class="brand" href="index.html"><svg viewBox="25 27 50 46" aria-hidden="true"><g fill="none" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><polyline stroke="#3cc4b4" points="31,50.5 50,33.5 69,50.5"/><polyline stroke="#fff" points="31,66.5 50,49.5 69,66.5"/></g></svg>ARROCORE</a>
       <p>AI consulting, product development and publishing for education.</p>
     </div>
-    <div><h4>Technology</h4><ul><li><a href="technology.html#services">Services</a></li><li><a href="technology.html#process">How we work</a></li><li><a href="technology.html#web">Websites</a></li></ul></div>
+    <div><h4>Technology</h4><ul><li><a href="technology.html#services">Services</a></li><li><a href="technology.html#process">How we work</a></li></ul></div>
     <div><h4>Arrocore Press</h4><ul><li><a href="press.html">About the Press</a></li><li><a href="press.html#books">Forthcoming books</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#journal">Journal</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <div class="fine"><span>© <span id="year">2026</span> Arrocore LLC · Colleyville, Texas</span><span>Arrocore Press is an imprint of Arrocore LLC.</span></div>
   </div>
 </footer>
 
-<script>
-{
-  // [category, title, display date, read time, file, ISO date]
-  // A post dated in the future stays hidden on arrocore.com until that day, so a scheduled post publishes itself.
-  // On any other host (such as a preview) it shows with a "Scheduled" label.
-  const posts = [
-    ["AI", "“1,000 Years of Science or 100 Years of Science in a Year”: Making Sense of AI’s Pace", "Dec 9, 2026", "4 min", "1000-years-or-100-years-of-science-in-a-year.html", "2026-12-09"],
-    ["Workforce", "The Disappearing First Rung: AI and the Shift Away from Junior Jobs", "Nov 18, 2026", "4 min", "ai-and-the-disappearing-first-rung.html", "2026-11-18"],
-    ["Workforce", "Equity Gaps: Who Wins and Who Loses as AI Transforms Healthcare and Education Jobs", "Oct 28, 2026", "4 min", "equity-gaps-ai-healthcare-education-jobs.html", "2026-10-28"],
-    ["Case studies", "Case Studies: Hospitals and Universities That Successfully Integrated AI, and the Jobs They Created (or Eliminated)", "Oct 14, 2026", "4 min", "case-studies-hospitals-universities-ai-jobs.html", "2026-10-14"],
-    ["Education", "Education’s Role in Preparing Students for Jobs That Don’t Exist Yet", "Aug 19, 2026", "3 min", "preparing-students-for-jobs-that-dont-exist-yet.html", "2026-08-19"],
-    ["Education", "Why Soft Skills Still Matter More Than Ever in an AI-Driven Job Market", "Jun 17, 2026", "3 min", "why-soft-skills-matter-more-than-ever.html", "2026-06-17"],
-    ["AI", "Multi-Agent Architecture: Four Implementation Approaches", "May 5, 2026", "8 min", "multi-agent-architecture-deep-dive.html", "2026-05-05"],
-    ["AI", "Building Autonomous Systems with Claude AI", "Apr 10, 2026", "5 min", "building-autonomous-systems-with-claude.html", "2026-04-10"],
-    ["Healthcare", "HIPAA-Compliant Data Pipelines", "Apr 7, 2026", "8 min", "hipaa-compliant-data-pipelines.html", "2026-04-07"],
-    ["AI", "Training Agentic Architecture Through Scenario Education", "Mar 18, 2026", "9 min", "training-agentic-architecture-through-scenario.html", "2026-03-18"],
-    ["Systems", "The Case for Boring Infrastructure", "Mar 3, 2026", "6 min", "the-case-for-boring-infrastructure.html", "2026-03-03"],
-    ["Strategy", "Web Presence as a Competitive Advantage", "Feb 28, 2026", "7 min", "web-presence-competitive-advantage.html", "2026-02-28"],
-    ["AI", "Multi-Agent LLM Architectures", "Feb 24, 2026", "12 min", "multi-agent-llm-architectures.html", "2026-02-24"],
-    ["Healthcare", "EHR Integration Without Losing Your Mind", "Feb 19, 2026", "10 min", "ehr-integration-without-losing-your-mind.html", "2026-02-19"]
-  ];
-  const live = /(^|\.)arrocore\.com$/.test(location.hostname);
-  const now = new Date();
-  const today = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-  const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  document.getElementById('posts').innerHTML = posts
-    .filter(p => !live || p[5] <= today)
-    .map(([c, t, d, r, u, iso]) => {
-      const when = iso > today ? `<span class="sched">Scheduled</span> · ${d}` : d;
-      return `<a href="blog/${u}"><strong>${esc(t)}</strong><span class="cat">${c}</span><em>${when} · ${r} read</em></a>`;
-    }).join('');
-}
-</script>
+<script src="js/posts.js"></script>
+<script>arrocorePosts(document.getElementById('posts'), { limit: 4, prefix: 'blog/' });</script>
 <script src="js/site.js"></script>
 </body>
 </html>

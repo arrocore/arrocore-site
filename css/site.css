@@ -298,3 +298,11 @@ h2.serif{font-size:clamp(32px,4vw,48px)}
   .hero::before{content:"";position:absolute;z-index:0;top:-140px;right:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(60,196,180,.22) 0%,rgba(60,196,180,.08) 40%,rgba(60,196,180,0) 70%);pointer-events:none}
   .hero>.wrap{position:relative;z-index:1}
 }
+
+/* journal: home shows the newest few, link to the full list */
+.all-posts{margin-top:24px}
+.all-posts a{font-size:16px;font-weight:600;color:var(--teal-dk);text-decoration:none}
+.all-posts a:hover{text-decoration:underline}
+.journal-head .wrap{max-width:var(--w)}
+.journal-head .post-meta{max-width:640px}
+.journal-all{padding:clamp(32px,5vw,56px) 0 clamp(56px,8vw,96px)}
