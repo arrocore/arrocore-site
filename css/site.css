@@ -289,3 +289,12 @@ h2.serif{font-size:clamp(32px,4vw,48px)}
   .wm-net::before{top:12px;right:-90px;width:320px;opacity:.08}
   .wm-letters::before{top:18px;bottom:auto;right:-70px;width:330px;opacity:.08}
 }
+
+/* Hero headline accents: teal for the technology practice, the Press serif for books */
+.hl-tech{color:var(--teal)}
+.hl-press{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:-.01em}
+/* Mobile hero: soft teal glow in place of the large chevron mark */
+@media (max-width:760px){
+  .hero::before{content:"";position:absolute;z-index:0;top:-140px;right:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(60,196,180,.22) 0%,rgba(60,196,180,.08) 40%,rgba(60,196,180,0) 70%);pointer-events:none}
+  .hero>.wrap{position:relative;z-index:1}
+}
