@@ -92,11 +92,10 @@ section{padding:clamp(64px,9vw,112px) 0}
 .fan img:nth-child(1){transform:rotate(-9deg) translateY(20px);margin-left:0}
 .fan img:nth-child(2){transform:rotate(-1deg) translateY(0);z-index:3;width:48%}
 .fan img:nth-child(3){transform:rotate(7deg) translateY(16px);z-index:1}
-.door.press .content{max-width:56%}
+.door.press .content{max-width:none}
 @media (max-width:760px){
   .doors{grid-template-columns:1fr}
   .door{min-height:0}
-  .door.press{padding-bottom:200px}
   .door.press .content{max-width:none}
   .fan{right:50%;transform:translateX(50%);bottom:-40px;width:270px}
 }
