@@ -37,7 +37,7 @@ section{padding:clamp(64px,9vw,112px) 0}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:.14em;font-size:17px}
 .brand svg{width:34px;height:31px;flex:none}
 .brand img{display:block;height:34px;width:auto}
-.door-logo{display:block;height:28px;width:auto;margin:0 0 20px}
+.door-logo{display:block;align-self:flex-start;height:28px;width:auto;margin:0 0 20px}
 .brand small{font-weight:500;letter-spacing:.06em;color:var(--teal);font-size:15px}
 .nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
 .nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--on-dark-2);padding:10px 12px;border-radius:8px}
