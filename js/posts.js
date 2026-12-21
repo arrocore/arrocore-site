@@ -4,20 +4,20 @@
  * On any other host (such as a preview) it shows with a "Scheduled" label. */
 window.arrocorePosts = function (el, opts) {
   const posts = [
-    ["AI", "“1,000 Years of Science or 100 Years of Science in a Year”: Making Sense of AI’s Pace", "Dec 9, 2026", "4 min", "1000-years-or-100-years-of-science-in-a-year.html", "2026-12-09"],
-    ["Workforce", "The Disappearing First Rung: AI and the Shift Away from Junior Jobs", "Nov 18, 2026", "4 min", "ai-and-the-disappearing-first-rung.html", "2026-11-18"],
-    ["Workforce", "Equity Gaps: Who Wins and Who Loses as AI Transforms Healthcare and Education Jobs", "Oct 28, 2026", "4 min", "equity-gaps-ai-healthcare-education-jobs.html", "2026-10-28"],
-    ["Case studies", "Case Studies: Hospitals and Universities That Successfully Integrated AI, and the Jobs They Created (or Eliminated)", "Oct 14, 2026", "4 min", "case-studies-hospitals-universities-ai-jobs.html", "2026-10-14"],
-    ["Education", "Education’s Role in Preparing Students for Jobs That Don’t Exist Yet", "Aug 19, 2026", "3 min", "preparing-students-for-jobs-that-dont-exist-yet.html", "2026-08-19"],
-    ["Education", "Why Soft Skills Still Matter More Than Ever in an AI-Driven Job Market", "Jun 17, 2026", "3 min", "why-soft-skills-matter-more-than-ever.html", "2026-06-17"],
-    ["AI", "Multi-Agent Architecture: Four Implementation Approaches", "May 5, 2026", "8 min", "multi-agent-architecture-deep-dive.html", "2026-05-05"],
-    ["AI", "Building Autonomous Systems with Claude AI", "Apr 10, 2026", "5 min", "building-autonomous-systems-with-claude.html", "2026-04-10"],
-    ["Healthcare", "HIPAA-Compliant Data Pipelines", "Apr 7, 2026", "8 min", "hipaa-compliant-data-pipelines.html", "2026-04-07"],
-    ["AI", "Training Agentic Architecture Through Scenario Education", "Mar 18, 2026", "9 min", "training-agentic-architecture-through-scenario.html", "2026-03-18"],
-    ["Systems", "The Case for Boring Infrastructure", "Mar 3, 2026", "6 min", "the-case-for-boring-infrastructure.html", "2026-03-03"],
-    ["Strategy", "Web Presence as a Competitive Advantage", "Feb 28, 2026", "7 min", "web-presence-competitive-advantage.html", "2026-02-28"],
-    ["AI", "Multi-Agent LLM Architectures", "Feb 24, 2026", "12 min", "multi-agent-llm-architectures.html", "2026-02-24"],
-    ["Healthcare", "EHR Integration Without Losing Your Mind", "Feb 19, 2026", "10 min", "ehr-integration-without-losing-your-mind.html", "2026-02-19"]
+    ["AI", "“1,000 Years of Science or 100 Years of Science in a Year”: Making Sense of AI’s Pace", "Dec 9, 2026", "4 min", "1000-years-or-100-years-of-science-in-a-year", "2026-12-09"],
+    ["Workforce", "The Disappearing First Rung: AI and the Shift Away from Junior Jobs", "Nov 18, 2026", "4 min", "ai-and-the-disappearing-first-rung", "2026-11-18"],
+    ["Workforce", "Equity Gaps: Who Wins and Who Loses as AI Transforms Healthcare and Education Jobs", "Oct 28, 2026", "4 min", "equity-gaps-ai-healthcare-education-jobs", "2026-10-28"],
+    ["Case studies", "Case Studies: Hospitals and Universities That Successfully Integrated AI, and the Jobs They Created (or Eliminated)", "Oct 14, 2026", "4 min", "case-studies-hospitals-universities-ai-jobs", "2026-10-14"],
+    ["Education", "Education’s Role in Preparing Students for Jobs That Don’t Exist Yet", "Aug 19, 2026", "3 min", "preparing-students-for-jobs-that-dont-exist-yet", "2026-08-19"],
+    ["Education", "Why Soft Skills Still Matter More Than Ever in an AI-Driven Job Market", "Jun 17, 2026", "3 min", "why-soft-skills-matter-more-than-ever", "2026-06-17"],
+    ["AI", "Multi-Agent Architecture: Four Implementation Approaches", "May 5, 2026", "8 min", "multi-agent-architecture-deep-dive", "2026-05-05"],
+    ["AI", "Building Autonomous Systems with Claude AI", "Apr 10, 2026", "5 min", "building-autonomous-systems-with-claude", "2026-04-10"],
+    ["Healthcare", "HIPAA-Compliant Data Pipelines", "Apr 7, 2026", "8 min", "hipaa-compliant-data-pipelines", "2026-04-07"],
+    ["AI", "Training Agentic Architecture Through Scenario Education", "Mar 18, 2026", "9 min", "training-agentic-architecture-through-scenario", "2026-03-18"],
+    ["Systems", "The Case for Boring Infrastructure", "Mar 3, 2026", "6 min", "the-case-for-boring-infrastructure", "2026-03-03"],
+    ["Strategy", "Web Presence as a Competitive Advantage", "Feb 28, 2026", "7 min", "web-presence-competitive-advantage", "2026-02-28"],
+    ["AI", "Multi-Agent LLM Architectures", "Feb 24, 2026", "12 min", "multi-agent-llm-architectures", "2026-02-24"],
+    ["Healthcare", "EHR Integration Without Losing Your Mind", "Feb 19, 2026", "10 min", "ehr-integration-without-losing-your-mind", "2026-02-19"]
   ];
   opts = opts || {};
   const prefix = opts.prefix || '';
