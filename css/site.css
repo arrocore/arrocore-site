@@ -311,7 +311,7 @@ h2.serif{font-size:clamp(32px,4vw,48px)}
 
 /* ---------- contact form (Dec 2026) ---------- */
 .contact-sec .contact{align-items:start}
-.ways-sm{margin-top:34px;grid-template-columns:1fr 1fr}
+.ways-sm{margin-top:34px;grid-template-columns:minmax(0,340px)}
 .ways-sm .way{padding:16px 18px}
 .ways-sm .way span{font-size:16px}
 @media (max-width:560px){.ways-sm{grid-template-columns:1fr}}
