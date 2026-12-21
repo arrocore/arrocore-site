@@ -1,3 +1,15 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/press",
+      "destination": "https://arrocorepress.com/",
+      "permanent": true
+    },
+    {
+      "source": "/press.html",
+      "destination": "https://arrocorepress.com/",
+      "permanent": true
+    }
+  ]
 }
