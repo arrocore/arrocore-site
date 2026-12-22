@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Journal | Arrocore</title>
+<title>Posts | Arrocore</title>
 <meta name="description" content="Practical writing from Arrocore on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.">
-<meta name="claude:search" content="Arrocore Journal index page: grey header band with a kicker, headline and short intro, then a two-column list of every article with category tag, date and read time.">
+<meta name="claude:search" content="Arrocore Posts index page: grey header band with a kicker, headline and short intro, then a two-column list of every article with category tag, date and read time.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arrocore.com/blog/">
-<meta property="og:title" content="Arrocore Journal">
+<meta property="og:title" content="Posts | Arrocore">
 <meta property="og:description" content="Practical writing from Arrocore on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.">
 <meta property="og:image" content="https://arrocore.com/og-image-2026.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
-<link rel="stylesheet" href="../css/site.css?v=4">
+<link rel="stylesheet" href="../css/site.css?v=7">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="../technology">Technology</a>
       <a href="../#press">Press</a>
-      <a href="./" aria-current="page">Journal</a>
+      <a href="./" aria-current="page">Posts</a>
       <a href="../#about">About</a>
       <a class="cta" href="../#contact">Contact</a>
     </nav>
@@ -45,14 +45,14 @@
 <main>
   <header class="post-head journal-head">
     <div class="wrap">
-      <p class="kicker">Journal</p>
+      <p class="kicker">Posts</p>
       <h1>Notes on AI, data, work and learning</h1>
       <p class="post-meta">Practical writing on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.</p>
     </div>
   </header>
   <section class="journal-all">
     <div class="wrap">
-      <div class="posts" id="posts"></div>
+      <div class="posts" id="post-list"></div>
     </div>
   </section>
 </main>
@@ -65,12 +65,12 @@
     </div>
     <div><h4>Technology</h4><ul><li><a href="../technology#services">Services</a></li><li><a href="../technology#process">How we work</a></li></ul></div>
     <div><h4>Arrocore Press</h4><ul><li><a href="https://arrocorepress.com/">About the Press</a></li><li><a href="https://arrocorepress.com/books.html">Forthcoming books</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="./">Journal</a></li><li><a href="../#about">About</a></li><li><a href="../#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/arrocore/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="./">Posts</a></li><li><a href="../#about">About</a></li><li><a href="../#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/arrocore/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     <div class="fine"><span>© <span id="year">2026</span> Arrocore LLC · Colleyville, Texas</span><span>Arrocore Press is an imprint of Arrocore LLC.</span></div>
   </div>
 </footer>
 <script src="../js/posts.js"></script>
-<script>arrocorePosts(document.getElementById('posts'));</script>
-<script src="../js/site.js"></script>
+<script>arrocorePosts(document.getElementById('post-list'));</script>
+<script src="../js/site.js?v=2"></script>
 </body>
 </html>

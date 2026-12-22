@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="VtYk26X9_bFTp7h4LhxShtJvOMpHjHcsvRGmwI-7R_c" />
-<title>Arrocore | AI consulting and Arrocore Press</title>
+<title>Arrocore | AI Consulting and Arrocore Press</title>
 <meta name="claude:search" content="Company website for Arrocore, with two sides: AI consulting and product development, and Arrocore Press, a publisher of technology and academic books for education. Dark charcoal and teal home page with two large panels, a journal list, an about section and contact details. Similar to a small consultancy and publisher's site.">
 <meta name="description" content="Arrocore designs AI systems, data platforms and software for organizations, and publishes technology and academic books for education through Arrocore Press. Based in Dallas–Fort Worth.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arrocore.com/">
-<meta property="og:title" content="Arrocore | AI consulting and Arrocore Press">
+<meta property="og:title" content="Arrocore | AI Consulting and Arrocore Press">
 <meta property="og:description" content="AI systems and software for organizations, and books for education through Arrocore Press.">
 <meta property="og:image" content="https://arrocore.com/og-image-2026.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
-<link rel="stylesheet" href="css/site.css?v=6">
+<link rel="stylesheet" href="css/site.css?v=7">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://arrocore.com/#org", "name": "Arrocore LLC", "alternateName": "Arrocore", "url": "https://arrocore.com/", "sameAs": ["https://www.linkedin.com/company/arrocore/"], "logo": "https://arrocore.com/img/mark.svg", "description": "AI consulting and product development, and Arrocore Press, a publisher of technology and academic books for education.", "founder": {"@type": "Person", "@id": "https://donaldhkim.com/#person", "name": "Donald H. Kim", "url": "https://donaldhkim.com/", "sameAs": ["https://www.linkedin.com/in/donaldhkim/"]}, "address": {"@type": "PostalAddress", "addressLocality": "Colleyville", "addressRegion": "TX", "addressCountry": "US"}, "department": {"@type": "Organization", "name": "Arrocore Press", "url": "https://arrocorepress.com/", "logo": "https://arrocore.com/img/arrocore-press-mark.svg"}}, {"@type": "WebSite", "@id": "https://arrocore.com/#website", "name": "Arrocore", "url": "https://arrocore.com/", "publisher": {"@id": "https://arrocore.com/#org"}}]}</script>
 </head>
 <body>
@@ -38,7 +38,7 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="technology">Technology</a>
       <a href="#press">Press</a>
-      <a href="#journal">Journal</a>
+      <a href="#posts">Posts</a>
       <a href="#about">About</a>
       <a class="cta" href="#contact">Contact</a>
     </nav>
@@ -126,17 +126,17 @@
     </div>
   </section>
 
-  <section id="journal" aria-labelledby="j-h">
+  <section id="posts" aria-labelledby="j-h">
     <div class="wrap">
       <div class="head">
         <div>
-          <p class="kicker">Journal</p>
+          <p class="kicker">Posts</p>
           <h2 id="j-h">Notes on AI, data, work and learning</h2>
         </div>
         <p class="lede muted">Practical writing on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.</p>
       </div>
-      <div class="posts" id="posts"></div>
-      <p class="all-posts"><a href="blog/">All articles &rarr;</a></p>
+      <div class="posts" id="post-list"></div>
+      <p class="all-posts"><a href="blog/">All posts &rarr;</a></p>
     </div>
   </section>
 
@@ -210,14 +210,14 @@
     </div>
     <div><h4>Technology</h4><ul><li><a href="technology#services">Services</a></li><li><a href="technology#process">How we work</a></li></ul></div>
     <div><h4>Arrocore Press</h4><ul><li><a href="https://arrocorepress.com/">About the Press</a></li><li><a href="https://arrocorepress.com/books.html">Forthcoming books</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="#journal">Journal</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/arrocore/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#posts">Posts</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/arrocore/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     <div class="fine"><span>© <span id="year">2026</span> Arrocore LLC · Colleyville, Texas</span><span>Arrocore Press is an imprint of Arrocore LLC.</span></div>
   </div>
 </footer>
 
 <script src="js/posts.js"></script>
-<script>arrocorePosts(document.getElementById('posts'), { limit: 4, prefix: 'blog/' });</script>
-<script src="js/site.js"></script>
+<script>arrocorePosts(document.getElementById('post-list'), { limit: 4, prefix: 'blog/' });</script>
+<script src="js/site.js?v=2"></script>
 <script src="js/contact.js?v=1"></script>
 </body>
 </html>

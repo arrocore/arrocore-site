@@ -335,3 +335,6 @@ h2.serif{font-size:clamp(32px,4vw,48px)}
 .cf-done h3{font-size:24px;margin:18px 0 8px}
 .cf-check{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;background:rgba(60,196,180,.14);border:1px solid rgba(60,196,180,.5)}
 .cf-check svg{width:26px;height:26px;fill:none;stroke:var(--teal);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* menu jumps: land each section's label a short, even distance below the header */
+section[id]{scroll-margin-top:calc(45px - clamp(64px,9vw,112px))}

@@ -1,4 +1,4 @@
-/* Journal articles, newest first. Shared by the home page and the Journal page.
+/* Posts, newest first. Shared by the home page and the Posts page.
  * [category, title, display date, read time, file, ISO date]
  * A post dated in the future stays hidden on arrocore.com until that day, so a scheduled post publishes itself.
  * On any other host (such as a preview) it shows with a "Scheduled" label. */
