@@ -27,10 +27,34 @@ window.arrocorePosts = function (el, opts) {
   const now = new Date();
   const today = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  let list = posts.filter(p => !live || p[5] <= today);
-  if (opts.limit) list = list.slice(0, opts.limit);
-  el.innerHTML = list.map(([c, t, d, r, u, iso]) => {
-    const when = iso > today ? `<span class="sched">Scheduled</span> · ${d}` : d;
-    return `<a href="${prefix}${u}"><strong>${esc(t)}</strong><span class="cat">${c}</span><em>${when} · ${r} read</em></a>`;
-  }).join('');
+  const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const visible = posts.filter(p => !live || p[5] <= today);
+  const render = topic => {
+    let list = topic ? visible.filter(p => slug(p[0]) === topic) : visible;
+    if (opts.limit) list = list.slice(0, opts.limit);
+    el.innerHTML = list.map(([c, t, d, r, u, iso]) => {
+      const when = iso > today ? `<span class="sched">Scheduled</span> · ${d}` : d;
+      return `<a href="${prefix}${u}"><strong>${esc(t)}</strong><span class="cat">${c}</span><em>${when} · ${r} read</em></a>`;
+    }).join('');
+  };
+  if (!opts.filter) { render(''); return; }
+  /* Topic filter: one button per category, most notes first, plus All. */
+  const counts = {};
+  visible.forEach(p => { counts[p[0]] = (counts[p[0]] || 0) + 1; });
+  const topics = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
+  let current = new URLSearchParams(location.search).get('topic') || '';
+  if (!topics.some(t => slug(t) === current)) current = '';
+  const btn = (key, label, n) => `<button type="button" data-topic="${key}" aria-pressed="${key === current}">${esc(label)} <span>${n}</span></button>`;
+  opts.filter.innerHTML = btn('', 'All', visible.length) + topics.map(t => btn(slug(t), t, counts[t])).join('');
+  opts.filter.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    current = b.dataset.topic;
+    opts.filter.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const url = new URL(location.href);
+    if (current) url.searchParams.set('topic', current); else url.searchParams.delete('topic');
+    history.replaceState(null, '', url);
+    render(current);
+  });
+  render(current);
 };

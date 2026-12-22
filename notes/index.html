@@ -7,7 +7,7 @@
 <meta name="description" content="Practical writing from Arrocore on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.">
 <meta name="claude:search" content="Arrocore Notes index page: grey header band with a kicker, headline and short intro, then a two-column list of every article with category tag, date and read time.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://arrocore.com/blog/">
+<meta property="og:url" content="https://arrocore.com/notes/">
 <meta property="og:title" content="Notes | Arrocore">
 <meta property="og:description" content="Practical writing from Arrocore on agent architectures, healthcare data, technology strategy, and how AI is changing work and education.">
 <meta property="og:image" content="https://arrocore.com/og-image-2026.png">
@@ -16,12 +16,12 @@
 <meta property="og:image:alt" content="Arrocore: AI consulting, product development and publishing">
 <meta name="twitter:image" content="https://arrocore.com/og-image-2026.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://arrocore.com/blog/">
+<link rel="canonical" href="https://arrocore.com/notes/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
-<link rel="stylesheet" href="../css/site.css?v=7">
+<link rel="stylesheet" href="../css/site.css?v=8">
 </head>
 <body>
 
@@ -52,6 +52,7 @@
   </header>
   <section class="journal-all">
     <div class="wrap">
+      <div class="topics" id="topics" role="group" aria-label="Filter notes by topic"></div>
       <div class="posts" id="post-list"></div>
     </div>
   </section>
@@ -69,8 +70,8 @@
     <div class="fine"><span>© <span id="year">2026</span> Arrocore LLC · Colleyville, Texas</span><span>Arrocore Press is an imprint of Arrocore LLC.</span></div>
   </div>
 </footer>
-<script src="../js/posts.js"></script>
-<script>arrocorePosts(document.getElementById('post-list'));</script>
+<script src="../js/posts.js?v=2"></script>
+<script>arrocorePosts(document.getElementById('post-list'), { filter: document.getElementById('topics') });</script>
 <script src="../js/site.js?v=3"></script>
 </body>
 </html>

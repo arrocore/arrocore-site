@@ -338,3 +338,12 @@ h2.serif{font-size:clamp(32px,4vw,48px)}
 
 /* menu jumps: land each section's label a short, even distance below the header */
 section[id]{scroll-margin-top:calc(45px - clamp(64px,9vw,112px))}
+
+/* notes page: topic filter */
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(24px,3vw,32px)}
+.topics button{font:600 14px/1 var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 14px;cursor:pointer;display:inline-flex;gap:8px;align-items:center;transition:border-color .15s,background .15s,color .15s}
+.topics button span{font-weight:500;color:var(--muted);font-size:13px}
+.topics button:hover{border-color:var(--teal-dk)}
+.topics button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.topics button[aria-pressed="true"] span{color:var(--teal)}
+a.cat{text-decoration:none}a.cat:hover{background:var(--teal);color:var(--ink)}

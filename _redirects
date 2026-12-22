@@ -1,3 +1,6 @@
 /press https://arrocorepress.com/ 301
 /press.html https://arrocorepress.com/ 301
 /press/ https://arrocorepress.com/ 301
+/blog /notes/ 301
+/blog/ /notes/ 301
+/blog/* /notes/:splat 301
