@@ -11,9 +11,9 @@
   if (y) y.textContent = new Date().getFullYear();
 }
 
-// Old #journal links now go to the Posts section.
-if (location.hash === '#journal') {
-  history.replaceState(null, '', location.pathname + location.search + '#posts');
-  var postsSec = document.getElementById('posts');
-  if (postsSec) postsSec.scrollIntoView();
+// Old #journal and #posts links now go to the Notes section.
+if (location.hash === '#journal' || location.hash === '#posts') {
+  history.replaceState(null, '', location.pathname + location.search + '#notes');
+  var notesSec = document.getElementById('notes');
+  if (notesSec) notesSec.scrollIntoView();
 }
