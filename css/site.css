@@ -282,7 +282,8 @@ h2.serif{font-size:clamp(32px,4vw,48px)}
 }
 
 /* Section watermarks (home page) */
-.wm{position:relative;overflow:hidden}
+/* clip, not hidden: a hidden box can still be scrolled inside, and Safari scrolled the Press section a bit more on each menu click */
+.wm{position:relative;overflow:hidden;overflow:clip}
 .wm>.wrap{position:relative;z-index:1}
 .wm::before{content:"";position:absolute;z-index:0;pointer-events:none}
 .wm-net::before{top:24px;right:-60px;width:min(460px,70vw);aspect-ratio:1;background:url(../img/wm-network.svg) no-repeat center/contain;opacity:.07}
