@@ -4,6 +4,7 @@
  * On any other host (such as a preview) it shows with a "Scheduled" label. */
 window.arrocorePosts = function (el, opts) {
   const posts = [
+    ["Education", "Why We Forget, and What Makes Learning Last", "Dec 27, 2026", "4 min", "why-we-forget-what-makes-learning-last", "2026-12-27"],
     ["AI", "Self-Improving AI by Mid-2027? What Anthropic Has Said, and What It Hasn’t", "Dec 22, 2026", "4 min", "anthropic-self-improving-ai-mid-2027", "2026-12-22"],
     ["AI", "When Agents Drift: What OpenAI’s EIM1 Incident Teaches About Oversight", "Dec 21, 2026", "4 min", "openai-eim1-agents-goal-drift", "2026-12-21"],
     ["AI", "“1,000 Years of Science or 100 Years of Science in a Year”: Making Sense of AI’s Pace", "Dec 9, 2026", "4 min", "1000-years-or-100-years-of-science-in-a-year", "2026-12-09"],
